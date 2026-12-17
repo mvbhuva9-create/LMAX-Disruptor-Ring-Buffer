@@ -40,7 +40,7 @@ Unlike traditional multi-stage pipelines that copy messages across separate queu
 
 ```text
 disruptor/
-├── CMakeLists.txt
+├── README.md
 ├── include/
 │   └── disruptor/
 │       ├── sequence.hpp          # Cache-line aligned atomic cursor + cpu_relax()
